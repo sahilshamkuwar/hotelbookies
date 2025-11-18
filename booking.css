@@ -1,0 +1,77 @@
+/* ======== BOOKING PAGE STYLE ======== */
+
+body {
+  font-family: "Inter", sans-serif;
+  background: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c")
+              no-repeat center center/cover;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass / Frosted Form Background */
+.booking-container {
+  max-width: 480px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  backdrop-filter: blur(6px);
+}
+
+}
+
+h1 {
+  color: #03045e;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  text-align: left;
+}
+
+.input-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.btn-book {
+  margin-top: 10px;
+  padding: 14px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-book:hover {
+  background: #005fcc;
+}

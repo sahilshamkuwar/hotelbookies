@@ -1,0 +1,350 @@
+/* ================== GLOBAL STYLES ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f8fbfd;
+  color: #03045e;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ================== NAVBAR ================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links li a {
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #0077ff;
+}
+
+.btn-primary {
+  background: #0077ff;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #005fcc;
+}
+
+.btn-secondary {
+  background: #f9f9f9;
+  color: #0077ff;
+  border: 2px solid #0077ff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+/* ================== HERO SECTION ================== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 20px;
+  background: #e0f0ff;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 50px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #0077ff;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons a {
+  margin-right: 15px;
+}
+
+.hero-image img {
+  width: 500px;
+  border-radius: 12px;
+}
+
+/* ================== ABOUT SECTION ================== */
+.about {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.about .section-subtext {
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* ================== ROOMS / SERVICES SECTION ================== */
+.services {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f8fbfd;
+}
+
+.services h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.services .section-subtext {
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.room-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.room-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 300px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.room-card:hover {
+  transform: translateY(-10px);
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.room-card h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+}
+
+.room-card p {
+  padding: 0 15px 15px;
+  color: #555;
+  font-size: 16px;
+}
+
+.room-card .btn-primary {
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* ================== TESTIMONIAL / VIDEO SECTION ================== */
+.testimonial-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.testimonial-video {
+  width: 500px;
+  height: 300px;
+  border-radius: 12px;
+}
+
+.testimonial-content {
+  max-width: 500px;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.client-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.client-role {
+  font-size: 14px;
+  color: #555;
+}
+
+.client-quote {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* ================== FOOTER ================== */
+.footer {
+  background: #03045e;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-section h3, .footer-section h4 {
+  margin-bottom: 15px;
+}
+
+.footer-section a {
+  display: block;
+  color: #fff;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-section a:hover {
+  color: #0077ff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.subscribe-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.subscribe-box input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  width: 200px;
+}
+
+.subscribe-box button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #0077ff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-box button:hover {
+  background: #005fcc;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 1024px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .testimonial-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .room-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+

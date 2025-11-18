@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Room – Hotel Bookies</title>
+
+  <link rel="stylesheet" href="booking.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body>
+
+  <div class="booking-container">
+
+    <h1>Book Your Stay</h1>
+    <p class="subtitle">Select your details below and reserve your room instantly.</p>
+
+    <form class="booking-form">
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="example@gmail.com" required>
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="9876543210" required>
+      </div>
+
+      <div class="input-group">
+        <label>Check-in Date</label>
+        <input type="date" required>
+      </div>
+
+      <div class="input-group">
+        <label>Check-out Date</label>
+        <input type="date" required>
+      </div>
+
+      <div class="input-group">
+        <label>Select Room Type</label>
+        <select required>
+          <option value="">Choose a room</option>
+          <option>Single Room – ₹2500/night</option>
+          <option>Double Room – ₹3500/night</option>
+          <option>Deluxe Suite – ₹6000/night</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-book">Confirm Booking</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
